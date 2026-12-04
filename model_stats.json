@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T01:39:21Z",
+  "last_updated": "2026-12-04T01:47:14Z",
   "history": {
     "2026-08-10": [
       {
@@ -16684,7 +16684,7 @@
           "standard"
         ],
         "change": -0.8720847674022472,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3-235b-a22b-thinking-2507",
@@ -16702,7 +16702,7 @@
           "standard"
         ],
         "change": -0.8871536301185446,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "microsoft/mai-image-2.5",
@@ -16720,7 +16720,7 @@
           "standard"
         ],
         "change": -0.9291606419228071,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "inclusionai/ling-3.2-flash-20261113",
@@ -16738,7 +16738,7 @@
           "free"
         ],
         "change": -0.9438663313141067,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       }
     ],
     "2026-11-28": [
@@ -16758,7 +16758,7 @@
           "batch"
         ],
         "change": 7.223693379790941,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5.6-terra-pro-20260709",
@@ -16776,7 +16776,7 @@
           "batch"
         ],
         "change": 7.123393316195373,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5.6-sol-pro-20260709",
@@ -16794,7 +16794,7 @@
           "batch"
         ],
         "change": 7,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "recraft/recraft-v4.1-flash-v2-20261113",
@@ -16812,7 +16812,7 @@
           "free"
         ],
         "change": -0.7905471499646967,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       }
     ],
     "2026-11-29": [
@@ -16832,7 +16832,7 @@
           "batch"
         ],
         "change": -0.6104239426585615,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "moonshotai/kimi-k2",
@@ -16850,7 +16850,7 @@
           "standard"
         ],
         "change": -0.977949002838444,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       }
     ],
     "2026-11-30": [
@@ -16870,7 +16870,7 @@
           "batch"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5.2-20251211",
@@ -16888,7 +16888,7 @@
           "batch"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "nvidia/nemotron-3.5-content-safety-20260604",
@@ -16906,7 +16906,7 @@
           "standard"
         ],
         "change": 0.4284056643081746,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "inclusionai/ling-3.0-tiny-20260806",
@@ -16924,7 +16924,7 @@
           "standard"
         ],
         "change": -0.19480817064721945,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "nex-agi/nex-n2.5-mini-20260908",
@@ -16942,7 +16942,7 @@
           "standard"
         ],
         "change": -0.4988802332263949,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "nex-agi/nex-n2.6-20261110",
@@ -16960,7 +16960,7 @@
           "standard"
         ],
         "change": -0.5977629397541425,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "nex-agi/nex-n2.5-pro-20260907",
@@ -16978,7 +16978,7 @@
           "standard"
         ],
         "change": -0.6225065621317554,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "moondream/moondream3.1-9b-a2b-20261013",
@@ -16996,7 +16996,7 @@
           "standard"
         ],
         "change": -0.6448094925090252,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "moondream/moondream3-preview-20261013",
@@ -17014,7 +17014,7 @@
           "standard"
         ],
         "change": -0.7242627895346274,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "anthropic/claude-4.5-haiku-20251001",
@@ -17032,7 +17032,7 @@
           "batch"
         ],
         "change": -0.9997258732627331,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       }
     ],
     "2026-12-01": [
@@ -17052,7 +17052,7 @@
           "batch"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/o3-2025-04-16",
@@ -17070,7 +17070,7 @@
           "batch"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5-mini-2025-08-07",
@@ -17088,7 +17088,7 @@
           "batch"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-4o-mini",
@@ -17106,7 +17106,7 @@
           "batch"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5.4-nano-20260317",
@@ -17124,7 +17124,7 @@
           "batch"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/text-embedding-3-small",
@@ -17142,7 +17142,7 @@
           "batch"
         ],
         "change": 0.5013174926035503,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-6.1-sol-pro-20260929",
@@ -17160,7 +17160,7 @@
           "batch"
         ],
         "change": 0.22649311998105312,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/text-embedding-3-large",
@@ -17178,7 +17178,7 @@
           "batch"
         ],
         "change": 0.14262410699971315,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-2.5-pro",
@@ -17196,7 +17196,7 @@
           "standard"
         ],
         "change": -0.3929060458503069,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "sao10k/l3.1-euryale-70b",
@@ -17214,7 +17214,7 @@
           "standard"
         ],
         "change": -0.44196557028916256,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-image-1-mini",
@@ -17232,7 +17232,7 @@
           "standard"
         ],
         "change": -0.4952211574629728,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5-image-mini",
@@ -17250,7 +17250,7 @@
           "standard"
         ],
         "change": -0.638352723497005,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-6-astra-pro-20260903",
@@ -17268,7 +17268,7 @@
           "batch"
         ],
         "change": -0.716567796841004,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       }
     ],
     "2026-12-02": [
@@ -17288,7 +17288,7 @@
           "batch"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-4.1-2025-04-14",
@@ -17306,7 +17306,7 @@
           "batch"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "meta/muse-glimmer-30b-20260810",
@@ -17324,7 +17324,7 @@
           "batch"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "morph/morph-v3-fast",
@@ -17342,7 +17342,7 @@
           "batch"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "inclusionai/ling-3.2-flash-20261113",
@@ -17360,7 +17360,7 @@
           "standard"
         ],
         "change": 55.75678877784516,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5.5-20260423",
@@ -17378,7 +17378,7 @@
           "batch"
         ],
         "change": 3.757137671394864,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "moonshotai/kimi-k2-0905",
@@ -17396,7 +17396,7 @@
           "standard"
         ],
         "change": 0.13367296006745175,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "recursive/flint-v1.0-20261021",
@@ -17415,7 +17415,7 @@
           "standard"
         ],
         "change": -0.12180364380569143,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-2.5-flash",
@@ -17433,7 +17433,7 @@
           "standard"
         ],
         "change": -0.37662848679132627,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-image-1",
@@ -17451,7 +17451,7 @@
           "standard"
         ],
         "change": -0.4528995756718529,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "minimax/minimax-m3-20260531",
@@ -17469,7 +17469,7 @@
           "batch"
         ],
         "change": -0.5338295364322195,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-embedding-001",
@@ -17487,7 +17487,7 @@
           "batch"
         ],
         "change": -0.7987472292097333,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       }
     ],
     "2026-12-03": [
@@ -17507,7 +17507,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "z-ai/glm-5.4-20261202",
@@ -17525,7 +17525,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "scaledown/toolcall-20261201",
@@ -17544,7 +17544,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "minimax/minimax-m4-20261203",
@@ -17562,7 +17562,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "recursive/flint-v1.1-20261202",
@@ -17581,7 +17581,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "stepfun/step-5-20261130",
@@ -17599,7 +17599,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "liquid/d1.3-ultra-20261130",
@@ -17617,7 +17617,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "deepseek/deepseek-v4.1-flash-20261017",
@@ -17637,7 +17637,7 @@
           "tee"
         ],
         "change": 0.43681884890437594,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "inclusionai/ling-3.2-air-20261125",
@@ -17655,7 +17655,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "z-ai/glm-5.3-flash-20260826",
@@ -17675,7 +17675,7 @@
           "tee"
         ],
         "change": 1.6176087940637343,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "black-forest-labs/flux-3-1-image-20261203",
@@ -17693,7 +17693,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "fish-audio/s3-pro-20261202",
@@ -17711,7 +17711,7 @@
           "free"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen-audio-3.1-tts-flash-20261202",
@@ -17729,7 +17729,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen-audio-3.1-tts-plus-20261202",
@@ -17747,7 +17747,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "recraft/recraft-v2-20261203",
@@ -17765,7 +17765,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "bytedance-seed/seed-audio-1-5-20261128",
@@ -17783,7 +17783,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "cohere/embed-english-v3.0-20261203",
@@ -17801,7 +17801,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "cohere/embed-v4.0",
@@ -17819,7 +17819,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "cohere/embed-multilingual-v3.0-20261203",
@@ -17837,7 +17837,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "mistralai/mistral-large-2512",
@@ -17856,7 +17856,7 @@
           "standard"
         ],
         "change": 91588.86091549296,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "mistralai/mistral-small-2603",
@@ -17875,7 +17875,7 @@
           "standard"
         ],
         "change": 9537.914029975022,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "mistralai/ministral-8b-2512",
@@ -17894,7 +17894,7 @@
           "standard"
         ],
         "change": 2498.6113449589097,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "morph/morph-v3-large",
@@ -17913,7 +17913,7 @@
           "standard"
         ],
         "change": 2412.107843137255,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5.6-luna-pro-20260709",
@@ -17932,7 +17932,7 @@
           "standard"
         ],
         "change": 132.2144428468198,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "anthropic/claude-4.6-opus-20260205",
@@ -17951,7 +17951,7 @@
           "standard"
         ],
         "change": 79.0900563803034,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "antdigital/lingdt-decision-fast-1.0-20261126",
@@ -17969,7 +17969,7 @@
           "free"
         ],
         "change": 78.9092287120868,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "mistralai/codestral-2508",
@@ -17988,7 +17988,7 @@
           "standard"
         ],
         "change": 59.717584369449376,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-6-sol-20260922",
@@ -18007,7 +18007,7 @@
           "standard"
         ],
         "change": 39.57832877969349,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5-nano-2025-08-07",
@@ -18026,7 +18026,7 @@
           "standard"
         ],
         "change": 38.60836556486154,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "inclusionai/lingsante-3.1-air-vl-20261126",
@@ -18044,7 +18044,7 @@
           "standard"
         ],
         "change": 14.135535451462264,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "tngtech/deepseek-r1t2-chimera",
@@ -18062,7 +18062,7 @@
           "standard"
         ],
         "change": 8.328525810661072,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "anthropic/claude-fable-5.1-20260831",
@@ -18081,7 +18081,7 @@
           "standard"
         ],
         "change": 7.988311802152862,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-6.2-sol-20261117",
@@ -18100,7 +18100,7 @@
           "standard"
         ],
         "change": 7.613557297234969,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "recraft/recraft-v4.1-flash-v2-20261113",
@@ -18118,7 +18118,7 @@
           "standard"
         ],
         "change": 6.597510844629932,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "kt/midm-k-3.0-pro",
@@ -18136,7 +18136,7 @@
           "standard"
         ],
         "change": 6.485574501929304,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-6.1-sol-20260929",
@@ -18155,7 +18155,7 @@
           "standard"
         ],
         "change": 4.259441112008247,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "fireworks/ember-1-20260923",
@@ -18173,7 +18173,7 @@
           "standard"
         ],
         "change": 4.235602026061756,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "bytedance-seed/seed-tts-3-0-20261125",
@@ -18191,7 +18191,7 @@
           "standard"
         ],
         "change": 4.2154112186934425,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "upstage/solar-mini-4-5-20261125",
@@ -18209,7 +18209,7 @@
           "standard"
         ],
         "change": 3.8907052274160705,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "mistralai/mistral-medium-3.5-20260430",
@@ -18228,7 +18228,7 @@
           "standard"
         ],
         "change": 3.8018752537640976,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "inference-net/schematron-v2-turbo-20260902",
@@ -18246,7 +18246,7 @@
           "standard"
         ],
         "change": 3.4255572255434177,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen-audio-3.0-tts-flash-20260723",
@@ -18264,7 +18264,7 @@
           "standard"
         ],
         "change": 3.3688737477653725,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "intfloat/e5-base-v2-20251117",
@@ -18282,7 +18282,7 @@
           "standard"
         ],
         "change": 3.003738013202867,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "cloudflare/clairic-20261029",
@@ -18300,7 +18300,7 @@
           "standard"
         ],
         "change": 2.9493730080859017,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "recraft/recraft-v4-styles-pro-20260826",
@@ -18318,7 +18318,7 @@
           "standard"
         ],
         "change": 2.5236005769536023,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-embedding-2",
@@ -18337,7 +18337,7 @@
           "standard"
         ],
         "change": 2.310283550605386,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-3.6-flash-20260721",
@@ -18356,7 +18356,7 @@
           "standard"
         ],
         "change": 2.3013299672294782,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
@@ -18375,7 +18375,7 @@
           "standard"
         ],
         "change": 2.232008588415904,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "nvidia/nemotron-3.5-embed-1b-20261021",
@@ -18393,7 +18393,7 @@
           "free"
         ],
         "change": 2.228629650130895,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-6.1-terra-20261026",
@@ -18412,7 +18412,7 @@
           "standard"
         ],
         "change": 1.9863274331602838,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "moonshotai/kimi-k3-20260715",
@@ -18431,7 +18431,7 @@
           "standard"
         ],
         "change": 1.9842029697260681,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-4-neon-20261118",
@@ -18450,7 +18450,7 @@
           "standard"
         ],
         "change": 1.9745649276820474,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-6.2-sol-pro-20261117",
@@ -18469,7 +18469,7 @@
           "standard"
         ],
         "change": 1.890248422500368,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "motif-technologies/motif-3",
@@ -18487,7 +18487,7 @@
           "standard"
         ],
         "change": 1.8447045610783854,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5.5-pro-20260423",
@@ -18505,7 +18505,7 @@
           "standard"
         ],
         "change": 1.6597700841603904,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "mistralai/mistral-large-4-0-20261006",
@@ -18523,7 +18523,7 @@
           "standard"
         ],
         "change": 1.6145442040558549,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3.7-plus-20260602",
@@ -18542,7 +18542,7 @@
           "standard"
         ],
         "change": 1.6048358970550494,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3.5-plus-20260420",
@@ -18560,7 +18560,7 @@
           "standard"
         ],
         "change": 1.5613754861911684,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-4.1-mini-2025-04-14",
@@ -18579,7 +18579,7 @@
           "standard"
         ],
         "change": 1.531491510825166,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-6.2-astra-20261117",
@@ -18598,7 +18598,7 @@
           "standard"
         ],
         "change": 1.523399632138839,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-3.5-flash-lite-20260721",
@@ -18617,7 +18617,7 @@
           "standard"
         ],
         "change": 1.3930653290863706,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "x-ai/grok-4.3-20260430",
@@ -18636,7 +18636,7 @@
           "standard"
         ],
         "change": 1.3717061284253527,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "moonshotai/kimi-k3.1-pro-20261023",
@@ -18655,7 +18655,7 @@
           "standard"
         ],
         "change": 1.308306233246368,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-6.2-astra-pro-20261117",
@@ -18674,7 +18674,7 @@
           "standard"
         ],
         "change": 1.2625644340882904,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "liquid/d1-ultra-20261015",
@@ -18692,7 +18692,7 @@
           "standard"
         ],
         "change": 1.236879441109383,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3-14b-04-28",
@@ -18710,7 +18710,7 @@
           "standard"
         ],
         "change": 1.1547825083493488,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3-coder-30b-a3b-instruct",
@@ -18728,7 +18728,7 @@
           "standard"
         ],
         "change": 1.1465905653017754,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "recraft/recraft-v4.1-pro-vector-20260514",
@@ -18746,7 +18746,7 @@
           "standard"
         ],
         "change": 1.1286417110963207,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemma-2-27b-it",
@@ -18764,7 +18764,7 @@
           "standard"
         ],
         "change": 1.1149662322301324,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "x-ai/grok-4.6-20260810",
@@ -18783,7 +18783,7 @@
           "standard"
         ],
         "change": 1.0905803611269638,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen-2.5-coder-32b-instruct",
@@ -18801,7 +18801,7 @@
           "standard"
         ],
         "change": 1.0874374017862496,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "cohere/rerank-5-fast-20261028",
@@ -18819,7 +18819,7 @@
           "standard"
         ],
         "change": 1.0699859090801453,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-4-hydrogen-20261112",
@@ -18838,7 +18838,7 @@
           "standard"
         ],
         "change": 1.0663462045988616,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-2.5-pro-tts",
@@ -18856,7 +18856,7 @@
           "standard"
         ],
         "change": 1.0504220058575684,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5.1-codex-mini-20251113",
@@ -18874,7 +18874,7 @@
           "standard"
         ],
         "change": 1.0424496060002943,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "cohere/command-a-03-2025",
@@ -18892,7 +18892,7 @@
           "standard"
         ],
         "change": 1.0177164702134438,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-oss-120b",
@@ -18911,7 +18911,7 @@
           "standard"
         ],
         "change": 0.9614210348371635,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "thinkingmachines/inkling-20260715",
@@ -18929,7 +18929,7 @@
           "standard"
         ],
         "change": 0.942792603240003,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "anthropic/claude-fable-5.2-20261109",
@@ -18948,7 +18948,7 @@
           "standard"
         ],
         "change": 0.9020361322659888,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "recraft/recraft-v4-20260413",
@@ -18966,7 +18966,7 @@
           "standard"
         ],
         "change": 0.8998510690785607,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-4o-2024-05-13",
@@ -18984,7 +18984,7 @@
           "standard"
         ],
         "change": 0.8895035915866826,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "baseten/groundhog-1-20261120",
@@ -19002,7 +19002,7 @@
           "standard"
         ],
         "change": 0.8613297270771434,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "baseten/elephant-1-20261021",
@@ -19020,7 +19020,7 @@
           "standard"
         ],
         "change": 0.8600674491434823,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-6-luna-pro-20260922",
@@ -19039,7 +19039,7 @@
           "standard"
         ],
         "change": 0.816322286963957,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "xiaomi/mimo-v2.6-flash-mopd-20260927",
@@ -19057,7 +19057,7 @@
           "standard"
         ],
         "change": 0.7918635145742607,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "meta/muse-wonder-20261012",
@@ -19075,7 +19075,7 @@
           "standard"
         ],
         "change": 0.7875159960658674,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "anthropic/claude-haiku-5.5-20261007",
@@ -19094,7 +19094,7 @@
           "standard"
         ],
         "change": 0.7809486866426745,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "amazon/titan-embed-text-v2-20261026",
@@ -19112,7 +19112,7 @@
           "standard"
         ],
         "change": 0.7729607701282033,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/o3-pro-2025-06-10",
@@ -19130,7 +19130,7 @@
           "standard"
         ],
         "change": 0.756384854704542,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3.5-122b-a10b-20260224",
@@ -19148,7 +19148,7 @@
           "standard"
         ],
         "change": 0.7323796887529802,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "meta/muse-spark-1.3-20260902",
@@ -19166,7 +19166,7 @@
           "standard"
         ],
         "change": 0.7187242474263931,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5.1-codex-20251113",
@@ -19184,7 +19184,7 @@
           "standard"
         ],
         "change": 0.7038975959178635,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "perplexity/pplx-decider-v1.3-20261112",
@@ -19202,7 +19202,7 @@
           "free"
         ],
         "change": 0.6874897653231622,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-6-luna-decisions-20261006",
@@ -19220,7 +19220,7 @@
           "standard"
         ],
         "change": 0.6774543213552982,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "sentence-transformers/all-minilm-l6-v2-20251117",
@@ -19238,7 +19238,7 @@
           "standard"
         ],
         "change": 0.6656190109393698,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "inclusionai/ling-3.1-flash-20261002",
@@ -19256,7 +19256,7 @@
           "standard"
         ],
         "change": 0.6654341919558883,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "tencent/hy4-preview-20260827",
@@ -19274,7 +19274,7 @@
           "standard"
         ],
         "change": 0.6637328875002297,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "upstage/solar-decide-flash-20261008",
@@ -19292,7 +19292,7 @@
           "standard"
         ],
         "change": 0.6629752988861014,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen-audio-3.0-tts-plus-20260723",
@@ -19310,7 +19310,7 @@
           "standard"
         ],
         "change": 0.6542749706368545,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3-next-80b-a3b-instruct-2509",
@@ -19328,7 +19328,7 @@
           "standard"
         ],
         "change": 0.6427079304683052,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "morph/reflex-20261103",
@@ -19346,7 +19346,7 @@
           "standard"
         ],
         "change": 0.6244193039773809,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "anthropic/claude-4.5-sonnet-20250929",
@@ -19364,7 +19364,7 @@
           "standard"
         ],
         "change": 0.6162710982171552,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "elevenlabs/eleven-v4-20260930",
@@ -19382,7 +19382,7 @@
           "standard"
         ],
         "change": 0.610849921275486,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "microsoft/phi-4",
@@ -19400,7 +19400,7 @@
           "standard"
         ],
         "change": 0.6102502583136981,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "anthropic/claude-sonnet-5.5-20260928",
@@ -19419,7 +19419,7 @@
           "standard"
         ],
         "change": 0.6076673165272818,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "liquid/d1.2-20261116",
@@ -19437,7 +19437,7 @@
           "standard"
         ],
         "change": 0.5946944557163248,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "prism-ml/ternary-bonsai-2-27b-20260918",
@@ -19455,7 +19455,7 @@
           "standard"
         ],
         "change": 0.590820548587623,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "speechify/simba-3.5-20261111",
@@ -19473,7 +19473,7 @@
           "standard"
         ],
         "change": 0.5792102178303051,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "sourceful/riverflow-v2.5-fast-20260605",
@@ -19491,7 +19491,7 @@
           "standard"
         ],
         "change": 0.5767117097500055,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "recraft/recraft-v3-20260413",
@@ -19509,7 +19509,7 @@
           "standard"
         ],
         "change": 0.567140885959082,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "cohere/rerank-5-pro-20261028",
@@ -19527,7 +19527,7 @@
           "standard"
         ],
         "change": 0.557166122625136,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "recraft/recraft-v4.1-utility-20260514",
@@ -19545,7 +19545,7 @@
           "standard"
         ],
         "change": 0.5446304827256954,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-chat-latest-20260505",
@@ -19563,7 +19563,7 @@
           "standard"
         ],
         "change": 0.544186311273583,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-4o-mini-2024-07-18",
@@ -19581,7 +19581,7 @@
           "standard"
         ],
         "change": 0.539528237413889,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "mistralai/ministral-3b-2512",
@@ -19599,7 +19599,7 @@
           "standard"
         ],
         "change": 0.5349733552394664,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "anthropic/claude-opus-5-20260723",
@@ -19618,7 +19618,7 @@
           "standard"
         ],
         "change": 0.5327956767089522,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "togethercomputer/tev1-4b-experimental-20260923",
@@ -19636,7 +19636,7 @@
           "standard"
         ],
         "change": 0.5205074845611882,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "cohere/command-a-plus-05-2026",
@@ -19654,7 +19654,7 @@
           "standard"
         ],
         "change": 0.511152787797468,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "sakana/fugu-ultra-v2-20260911",
@@ -19672,7 +19672,7 @@
           "standard"
         ],
         "change": 0.5104756611030544,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "sourceful/riverflow-v2.6-pro-20261029",
@@ -19690,7 +19690,7 @@
           "standard"
         ],
         "change": 0.5008531871328024,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "tencent/hy-mt2-7b-20260521",
@@ -19708,7 +19708,7 @@
           "standard"
         ],
         "change": 0.48238002543387365,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-4",
@@ -19726,7 +19726,7 @@
           "standard"
         ],
         "change": 0.4766991112977128,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "heygen/heygen-decision-1-20261112",
@@ -19744,7 +19744,7 @@
           "standard"
         ],
         "change": 0.4692408071491625,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "recraft/recraft-v4.1-utility-pro-20260514",
@@ -19762,7 +19762,7 @@
           "standard"
         ],
         "change": 0.46735928756869066,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "black-forest-labs/flux-3-image-klein-20261015",
@@ -19780,7 +19780,7 @@
           "standard"
         ],
         "change": 0.46297351728252517,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "microsoft/mai-voice-2-flash-20260723",
@@ -19798,7 +19798,7 @@
           "standard"
         ],
         "change": 0.4611772225501902,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "meta-llama/llama-4-scout-17b-16e-instruct",
@@ -19816,7 +19816,7 @@
           "standard"
         ],
         "change": 0.44972357417209785,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "microsoft/mai-image-2.7-flash-20261117",
@@ -19834,7 +19834,7 @@
           "standard"
         ],
         "change": 0.4455107546136457,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "recraft/recraft-v4-styles-pro-vector-20260826",
@@ -19852,7 +19852,7 @@
           "standard"
         ],
         "change": 0.42133285288023664,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5.6-luna-20260709",
@@ -19871,7 +19871,7 @@
           "standard"
         ],
         "change": 0.4211670676477499,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "cloudflare/clef-omni-20261009",
@@ -19889,7 +19889,7 @@
           "standard"
         ],
         "change": 0.41628505696574725,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "baseten/bison-1-20261120",
@@ -19907,7 +19907,7 @@
           "standard"
         ],
         "change": 0.41448659618077893,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-3-flash-preview-20251217",
@@ -19926,7 +19926,7 @@
           "standard"
         ],
         "change": 0.3975705332986738,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428",
@@ -19945,7 +19945,7 @@
           "standard"
         ],
         "change": 0.3928018170326307,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "cohere/embed-5-fast-20261029",
@@ -19963,7 +19963,7 @@
           "standard"
         ],
         "change": 0.37781190325789776,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen-plus-2025-01-25",
@@ -19981,7 +19981,7 @@
           "standard"
         ],
         "change": 0.37083988837029735,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "fish-audio/s2-pro-20260729",
@@ -19999,7 +19999,7 @@
           "standard"
         ],
         "change": 0.3696567347324041,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "black-forest-labs/flux.2-klein-4b",
@@ -20017,7 +20017,7 @@
           "standard"
         ],
         "change": 0.3658006419097919,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "liquid/lfm-3-1.7b-20261106",
@@ -20036,7 +20036,7 @@
           "standard"
         ],
         "change": 0.3620629320680173,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3.6-27b-20260422",
@@ -20054,7 +20054,7 @@
           "standard"
         ],
         "change": 0.3619135756887405,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "heygen/heygen-voice-1-20261009",
@@ -20072,7 +20072,7 @@
           "standard"
         ],
         "change": 0.36056366071170515,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "writer/palmyra-x5-20250428",
@@ -20090,7 +20090,7 @@
           "standard"
         ],
         "change": 0.3559986204867541,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "mistralai/mistral-large",
@@ -20108,7 +20108,7 @@
           "standard"
         ],
         "change": 0.35575870470975224,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "x-ai/grok-4.7-20260916",
@@ -20127,7 +20127,7 @@
           "standard"
         ],
         "change": 0.35318754863654017,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "thinkingmachines/inkling-2-small-20261107",
@@ -20145,7 +20145,7 @@
           "standard"
         ],
         "change": 0.3442403159703511,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "mistralai/voxtral-mini-tts-3-0-20261020",
@@ -20163,7 +20163,7 @@
           "standard"
         ],
         "change": 0.3413109130218748,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "nvidia/nemotron-3.5-lightning-20260807",
@@ -20182,7 +20182,7 @@
           "standard"
         ],
         "change": 0.33955361919840854,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "nousresearch/hermes-4-405b",
@@ -20200,7 +20200,7 @@
           "standard"
         ],
         "change": 0.32374978126672227,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "meta/muse-ember-20261109",
@@ -20218,7 +20218,7 @@
           "standard"
         ],
         "change": 0.32122626196268134,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "elevenlabs/eleven-flash-v2.5-20260930",
@@ -20236,7 +20236,7 @@
           "standard"
         ],
         "change": 0.321146650942164,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "deepgram/flux-tts-20260812",
@@ -20254,7 +20254,7 @@
           "standard"
         ],
         "change": 0.32029080954041245,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "microsoft/mai-image-2.7-20261117",
@@ -20272,7 +20272,7 @@
           "standard"
         ],
         "change": 0.3186436363626025,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "heygen/heygen-voice-1-turbo-20261009",
@@ -20291,7 +20291,7 @@
           "standard"
         ],
         "change": 0.3109862844499898,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "meta/muse-spark-1.1-20260709",
@@ -20309,7 +20309,7 @@
           "standard"
         ],
         "change": 0.3056230418837519,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "parallel/decisions-fast-20261106",
@@ -20327,7 +20327,7 @@
           "standard"
         ],
         "change": 0.3026688528827544,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "venice/uncensored",
@@ -20345,7 +20345,7 @@
           "standard"
         ],
         "change": 0.3024769317385102,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "moonshotai/kimi-k2.6-20260420",
@@ -20363,7 +20363,7 @@
           "standard"
         ],
         "change": 0.2990044905037045,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "nvidia/nemotron-3-nano-30b-a3b",
@@ -20381,7 +20381,7 @@
           "standard"
         ],
         "change": 0.29608927152058623,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/o3-2025-04-16",
@@ -20399,7 +20399,7 @@
           "standard"
         ],
         "change": 0.2926274893796807,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-3.1-pro-preview-20260219",
@@ -20418,7 +20418,7 @@
           "standard"
         ],
         "change": 0.2866287660381095,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "meta/muse-spark-open-20261015",
@@ -20436,7 +20436,7 @@
           "standard"
         ],
         "change": 0.2838069316395499,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3.5-27b-20260224",
@@ -20454,7 +20454,7 @@
           "standard"
         ],
         "change": 0.28027621092280336,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "relace/relace-search-20251208",
@@ -20472,7 +20472,7 @@
           "standard"
         ],
         "change": 0.26834734201549965,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "cloudflare/clef-flash",
@@ -20490,7 +20490,7 @@
           "standard"
         ],
         "change": 0.2643681867082466,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "gryphe/mythomax-l2-13b",
@@ -20508,7 +20508,7 @@
           "standard"
         ],
         "change": 0.2580701713784907,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "anthropic/claude-sonnet-5-20260630",
@@ -20527,7 +20527,7 @@
           "standard"
         ],
         "change": 0.25706490508803864,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "upstage/solar-mini4-20260922",
@@ -20545,7 +20545,7 @@
           "standard"
         ],
         "change": 0.2543828376723574,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "inclusionai/ling-3.0-flash-vl-20260910",
@@ -20563,7 +20563,7 @@
           "standard"
         ],
         "change": 0.25249815199241915,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "aion-labs/aion-3.5-20260923",
@@ -20581,7 +20581,7 @@
           "standard"
         ],
         "change": 0.24953237205949635,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5.4-mini-20260317",
@@ -20600,7 +20600,7 @@
           "standard"
         ],
         "change": 0.24912921177509714,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "ibm-granite/granite-4.2-8b-20260831",
@@ -20618,7 +20618,7 @@
           "standard"
         ],
         "change": 0.24740997735785328,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "mistralai/voxtral-mini-transcribe-2602",
@@ -20636,7 +20636,7 @@
           "standard"
         ],
         "change": 0.2425537263621401,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-image-2.6-sunburst-20261104",
@@ -20654,7 +20654,7 @@
           "standard"
         ],
         "change": 0.23712151627474387,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "tencent/hy-image-v3.5-preview-20260922",
@@ -20672,7 +20672,7 @@
           "standard"
         ],
         "change": 0.2369643540757573,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "aion-labs/aion-3.5-mini-20260923",
@@ -20690,7 +20690,7 @@
           "standard"
         ],
         "change": 0.22490157413818637,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "particle-ai/particle-1-20261027",
@@ -20709,7 +20709,7 @@
           "standard"
         ],
         "change": 0.22107968073152143,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "anthropic/claude-opus-5.5-20260921",
@@ -20728,7 +20728,7 @@
           "standard"
         ],
         "change": 0.2156511887692958,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "z-ai/glm-4.7-20251222",
@@ -20746,7 +20746,7 @@
           "standard"
         ],
         "change": 0.2138601083278771,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5.6-sol-20260709",
@@ -20765,7 +20765,7 @@
           "standard"
         ],
         "change": 0.21315594104400978,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "voyageai/voyage-code-4-20260812",
@@ -20783,7 +20783,7 @@
           "standard"
         ],
         "change": 0.2093310247436466,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-oss-safeguard-20b",
@@ -20801,7 +20801,7 @@
           "standard"
         ],
         "change": 0.2086229042106694,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "microsoft/microsoft-decision-1-20261009",
@@ -20819,7 +20819,7 @@
           "standard"
         ],
         "change": 0.199153219416044,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3-coder-480b-a35b-07-25",
@@ -20837,7 +20837,7 @@
           "standard"
         ],
         "change": 0.19875191453630062,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "sourceful/riverflow-v2-pro-20260130",
@@ -20855,7 +20855,7 @@
           "standard"
         ],
         "change": 0.19754136198082295,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "cohere/command-r7b-12-2024",
@@ -20873,7 +20873,7 @@
           "standard"
         ],
         "change": 0.19658988931133817,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5.4-image-2-20260421",
@@ -20891,7 +20891,7 @@
           "standard"
         ],
         "change": 0.19501981147395875,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "x-ai/grok-4.5-20260708",
@@ -20909,7 +20909,7 @@
           "standard"
         ],
         "change": 0.19374708387304132,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "elevenlabs/eleven-v4-turbo-20260930",
@@ -20927,7 +20927,7 @@
           "standard"
         ],
         "change": 0.19249274981823078,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "microsoft/microsoft-decision-1.1-20261117",
@@ -20945,7 +20945,7 @@
           "standard"
         ],
         "change": 0.1903967382114152,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "cohere/command-r-08-2024",
@@ -20963,7 +20963,7 @@
           "standard"
         ],
         "change": 0.18516261260927327,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "deepseek/deepseek-chat-v3",
@@ -20981,7 +20981,7 @@
           "standard"
         ],
         "change": 0.18514839431947536,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "recraft/recraft-v4-pro-vector-20260514",
@@ -20999,7 +20999,7 @@
           "standard"
         ],
         "change": 0.18405512852995998,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3.5-9b-20260310",
@@ -21017,7 +21017,7 @@
           "standard"
         ],
         "change": 0.1789312602706097,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "x-ai/grok-voice-tts-1.0",
@@ -21035,7 +21035,7 @@
           "standard"
         ],
         "change": 0.17066544133020636,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "tencent/hy-world-2.1-panorama-20261112",
@@ -21053,7 +21053,7 @@
           "standard"
         ],
         "change": 0.17021858978727555,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3-reranker-8b",
@@ -21071,7 +21071,7 @@
           "standard"
         ],
         "change": 0.16693903959746714,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "microsoft/mai-image-2.6-20260904",
@@ -21089,7 +21089,7 @@
           "standard"
         ],
         "change": 0.1667073967594688,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "deepseek/deepseek-v4.1-flash-20260910",
@@ -21108,7 +21108,7 @@
           "standard"
         ],
         "change": 0.16352391404083352,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3-vl-30b-a3b-instruct",
@@ -21126,7 +21126,7 @@
           "standard"
         ],
         "change": 0.1575373406610814,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "z-ai/glm-5.2-20260616",
@@ -21144,7 +21144,7 @@
           "standard"
         ],
         "change": 0.15626311895557474,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "sentence-transformers/all-mpnet-base-v2-20251117",
@@ -21162,7 +21162,7 @@
           "standard"
         ],
         "change": 0.15569488684068666,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "sourceful/riverflow-v2-fast-20260130",
@@ -21180,7 +21180,7 @@
           "standard"
         ],
         "change": 0.1549526808898739,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "bytedance-seed/seed-2.0-mini-20260224",
@@ -21198,7 +21198,7 @@
           "standard"
         ],
         "change": 0.15006159055302132,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-3-pro-image-preview-20251120",
@@ -21216,7 +21216,7 @@
           "standard"
         ],
         "change": 0.14961346665646352,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "anthropic/claude-4.1-opus-20250805",
@@ -21234,7 +21234,7 @@
           "standard"
         ],
         "change": 0.14769759435429475,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "bytedance-seed/seedream-5-0-lite-20260812",
@@ -21252,7 +21252,7 @@
           "standard"
         ],
         "change": 0.13842922244439965,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/text-embedding-3-small",
@@ -21270,7 +21270,7 @@
           "standard"
         ],
         "change": 0.13793274673458558,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-3.1-flash-tts-preview",
@@ -21288,7 +21288,7 @@
           "standard"
         ],
         "change": 0.13791092636945615,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-6-sol-pro-20260922",
@@ -21306,7 +21306,7 @@
           "standard"
         ],
         "change": 0.1342862390723281,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-3.5-turbo-16k",
@@ -21324,7 +21324,7 @@
           "standard"
         ],
         "change": 0.13229675343499248,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-3.1-flash-lite-preview-20260303",
@@ -21342,7 +21342,7 @@
           "standard"
         ],
         "change": 0.13107975958048504,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "voyageai/rerank-3-lite-20260930",
@@ -21360,7 +21360,7 @@
           "standard"
         ],
         "change": 0.13019000952502016,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "perplexity/pplx-decider-flash-v1.2-20261016",
@@ -21378,7 +21378,7 @@
           "standard"
         ],
         "change": 0.1295606488343175,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "baai/bge-m3-20251117",
@@ -21396,7 +21396,7 @@
           "standard"
         ],
         "change": 0.1258830176246494,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-image-2",
@@ -21414,7 +21414,7 @@
           "standard"
         ],
         "change": 0.12250774583859765,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemma-4-31b-it-20260402",
@@ -21433,7 +21433,7 @@
           "standard"
         ],
         "change": 0.11533641734429882,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "meta-llama/llama-3.2-3b-instruct",
@@ -21451,7 +21451,7 @@
           "standard"
         ],
         "change": 0.11397586266197397,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen2.5-vl-72b-instruct",
@@ -21469,7 +21469,7 @@
           "standard"
         ],
         "change": 0.11393892849460738,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "voyageai/rerank-2.5-20260727",
@@ -21487,7 +21487,7 @@
           "standard"
         ],
         "change": 0.1126477731374155,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "deepseek/deepseek-v4-pro-20260813",
@@ -21505,7 +21505,7 @@
           "standard"
         ],
         "change": 0.11212769177320894,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5.4-20260305",
@@ -21524,7 +21524,7 @@
           "standard"
         ],
         "change": 0.1115796530081113,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "baidu/ernie-light-dt-1.0-intl-20261110",
@@ -21542,7 +21542,7 @@
           "standard"
         ],
         "change": 0.10957604996546483,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "bytedance-seed/seedream-5-5-20261112",
@@ -21560,7 +21560,7 @@
           "standard"
         ],
         "change": 0.10953976893805818,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "deepseek/deepseek-chat-v3-0324",
@@ -21578,7 +21578,7 @@
           "standard"
         ],
         "change": 0.10306537131961399,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3.6-plus-04-02",
@@ -21596,7 +21596,7 @@
           "standard"
         ],
         "change": 0.10101057717129135,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "z-ai/glm-4.6",
@@ -21614,7 +21614,7 @@
           "standard"
         ],
         "change": 0.09866203554033469,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/text-embedding-3-large",
@@ -21632,7 +21632,7 @@
           "standard"
         ],
         "change": 0.09835428253462064,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "deepseek/deepseek-r1-0528",
@@ -21650,7 +21650,7 @@
           "standard"
         ],
         "change": 0.09777534753698441,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-3.5-flash-20260519",
@@ -21669,7 +21669,7 @@
           "standard"
         ],
         "change": 0.09748043773041283,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-image-2.5-flare-20260908",
@@ -21687,7 +21687,7 @@
           "standard"
         ],
         "change": 0.09491021875809952,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "mistralai/mistral-embed-2312",
@@ -21705,7 +21705,7 @@
           "standard"
         ],
         "change": 0.09458787681407659,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3.8-max-20260902",
@@ -21724,7 +21724,7 @@
           "standard"
         ],
         "change": 0.09078216620970316,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3.5-397b-a17b-20260216",
@@ -21742,7 +21742,7 @@
           "standard"
         ],
         "change": 0.09063242779369961,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "z-ai/glm-5-20260211",
@@ -21760,7 +21760,7 @@
           "standard"
         ],
         "change": 0.09001115372364026,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-3.7-flash-20260813",
@@ -21779,7 +21779,7 @@
           "standard"
         ],
         "change": 0.08943765942710864,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "deepseek/deepseek-v3.1-terminus",
@@ -21797,7 +21797,7 @@
           "standard"
         ],
         "change": 0.08841167148120663,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "bytedance-seed/seedream-5-0-flash-20261001",
@@ -21815,7 +21815,7 @@
           "standard"
         ],
         "change": 0.08699156121231047,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5.5-20260423",
@@ -21833,7 +21833,7 @@
           "standard"
         ],
         "change": 0.08671141469686101,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "xiaomi/mimo-v2.6-pro-20260921",
@@ -21851,7 +21851,7 @@
           "standard"
         ],
         "change": 0.08330919147806981,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "krea/krea-2-medium-turbo-20260720",
@@ -21869,7 +21869,7 @@
           "standard"
         ],
         "change": 0.08248072479715242,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "recraft/recraft-v4-vector-20260514",
@@ -21887,7 +21887,7 @@
           "standard"
         ],
         "change": 0.08166267767762911,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "microsoft/mai-voice-2.1-flash-20261001",
@@ -21905,7 +21905,7 @@
           "standard"
         ],
         "change": 0.07986944968864562,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-image-2.5-sunburst-20260908",
@@ -21923,7 +21923,7 @@
           "standard"
         ],
         "change": 0.07904170653049153,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "recraft/recraft-v4-styles-vector-20260826",
@@ -21941,7 +21941,7 @@
           "standard"
         ],
         "change": 0.07842570909300972,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-3.1-flash-lite-20260507",
@@ -21960,7 +21960,7 @@
           "standard"
         ],
         "change": 0.07838030332131365,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3.8-omni-flash-20260918",
@@ -21978,7 +21978,7 @@
           "standard"
         ],
         "change": 0.07804613413161066,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "elevenlabs/eleven-v3-20260930",
@@ -21996,7 +21996,7 @@
           "standard"
         ],
         "change": 0.07363100011309502,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "black-forest-labs/flux.2-pro",
@@ -22014,7 +22014,7 @@
           "standard"
         ],
         "change": 0.07319348049828078,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "inclusionai/ling-3.0-flash-20260723",
@@ -22032,7 +22032,7 @@
           "standard"
         ],
         "change": 0.07266533689136283,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3.6-flash",
@@ -22050,7 +22050,7 @@
           "standard"
         ],
         "change": 0.06991089882514501,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5.4-pro-20260305",
@@ -22068,7 +22068,7 @@
           "standard"
         ],
         "change": 0.06947426434938116,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3.7-flash-20260727",
@@ -22086,7 +22086,7 @@
           "standard"
         ],
         "change": 0.06932788229667927,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "meta-llama/llama-3.1-8b-instruct",
@@ -22104,7 +22104,7 @@
           "standard"
         ],
         "change": 0.06798461248620355,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5.3-codex-20260224",
@@ -22122,7 +22122,7 @@
           "standard"
         ],
         "change": 0.06741934619459829,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "microsoft/mai-voice-2.1-20261001",
@@ -22140,7 +22140,7 @@
           "standard"
         ],
         "change": 0.06660537411203608,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "heygen/heygen-decision-1-turbo-20261112",
@@ -22158,7 +22158,7 @@
           "standard"
         ],
         "change": 0.06595375599558609,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-3.5-turbo-0613",
@@ -22176,7 +22176,7 @@
           "standard"
         ],
         "change": 0.061995775386895165,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "z-ai/glm-4.5",
@@ -22194,7 +22194,7 @@
           "standard"
         ],
         "change": 0.06183068064778982,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen-2.5-72b-instruct",
@@ -22212,7 +22212,7 @@
           "standard"
         ],
         "change": 0.057654710556329675,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "x-ai/grok-imagine-image-2.0-20260811",
@@ -22230,7 +22230,7 @@
           "standard"
         ],
         "change": 0.05629050958382857,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-2.5-flash-tts",
@@ -22248,7 +22248,7 @@
           "standard"
         ],
         "change": 0.05538841131508508,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3.5-flash-20260224",
@@ -22266,7 +22266,7 @@
           "standard"
         ],
         "change": 0.055106479856465114,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "moonshotai/kimi-k2.5-0127",
@@ -22284,7 +22284,7 @@
           "standard"
         ],
         "change": 0.05090132181558497,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-3.1-flash-image-20260528",
@@ -22302,7 +22302,7 @@
           "standard"
         ],
         "change": 0.04935081901946707,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "z-ai/glm-5.3-20260816",
@@ -22321,7 +22321,7 @@
           "standard"
         ],
         "change": 0.04786060927245852,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "amazon/titan-embed-text-v1-20261026",
@@ -22339,7 +22339,7 @@
           "standard"
         ],
         "change": 0.04701775533582056,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-decision-1-20261111",
@@ -22357,7 +22357,7 @@
           "standard"
         ],
         "change": 0.04473067576889945,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "typesafe/jev-1.14-20261014",
@@ -22375,7 +22375,7 @@
           "standard"
         ],
         "change": 0.043404319830599655,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "microsoft/mai-voice-2",
@@ -22393,7 +22393,7 @@
           "standard"
         ],
         "change": 0.043026693043051636,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-3.8-flash-20260902",
@@ -22412,7 +22412,7 @@
           "standard"
         ],
         "change": 0.042873105076355965,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5-mini-2025-08-07",
@@ -22430,7 +22430,7 @@
           "standard"
         ],
         "change": 0.04113621259382528,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "baai/bge-base-en-v1.5-20251117",
@@ -22448,7 +22448,7 @@
           "standard"
         ],
         "change": 0.040793251456318784,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "voyageai/voyage-4-large-20260727",
@@ -22466,7 +22466,7 @@
           "standard"
         ],
         "change": 0.03674102943813848,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "thenlper/gte-base-20251117",
@@ -22484,7 +22484,7 @@
           "standard"
         ],
         "change": 0.03527236120170874,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-3.5-transcribe-20260827",
@@ -22502,7 +22502,7 @@
           "standard"
         ],
         "change": 0.03520443001721103,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "respan/span-02-20261015",
@@ -22520,7 +22520,7 @@
           "standard"
         ],
         "change": 0.03301370407559515,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3-vl-235b-a22b-instruct",
@@ -22538,7 +22538,7 @@
           "standard"
         ],
         "change": 0.030368221901323045,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "nvidia/nemotron-3.5-embed-8b-20261021",
@@ -22556,7 +22556,7 @@
           "free"
         ],
         "change": 0.028569757332707984,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-4o-transcribe",
@@ -22574,7 +22574,7 @@
           "standard"
         ],
         "change": 0.027793880655793208,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "perplexity/pplx-decider-v1.2-20261016",
@@ -22592,7 +22592,7 @@
           "standard"
         ],
         "change": 0.026930232042182298,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "fish-audio/drama-3-20261013",
@@ -22610,7 +22610,7 @@
           "standard"
         ],
         "change": 0.02636683435092784,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3.8-2.4t-a95b-20260812",
@@ -22628,7 +22628,7 @@
           "standard"
         ],
         "change": 0.02614542803964589,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-4o",
@@ -22647,7 +22647,7 @@
           "standard"
         ],
         "change": 0.02530280060343757,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "elevenlabs/eleven-multilingual-v2-20260930",
@@ -22665,7 +22665,7 @@
           "standard"
         ],
         "change": 0.024413202747779996,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "minimax/minimax-m3.1-flash-20261019",
@@ -22683,7 +22683,7 @@
           "standard"
         ],
         "change": 0.022345110556714124,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "x-ai/grok-4.20-multi-agent-20260309",
@@ -22701,7 +22701,7 @@
           "standard"
         ],
         "change": 0.021203965705515745,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-3.8-flash-tts-20260922",
@@ -22719,7 +22719,7 @@
           "standard"
         ],
         "change": 0.018298120729129418,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "fish-audio/s2.1-pro-free-20260729",
@@ -22737,7 +22737,7 @@
           "free"
         ],
         "change": 0.013831265062691578,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-6.1-terra-pro-20261026",
@@ -22756,7 +22756,7 @@
           "standard"
         ],
         "change": 0.013731396543186726,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "meta/muse-spark-1.2-contributor-20260805",
@@ -22774,7 +22774,7 @@
           "standard"
         ],
         "change": 0.013187298883305623,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "aion-labs/aion-rp-llama-3.1-8b",
@@ -22792,7 +22792,7 @@
           "standard"
         ],
         "change": 0.012456807063861156,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "anthropic/claude-4.7-opus-20260416",
@@ -22810,7 +22810,7 @@
           "standard"
         ],
         "change": 0.012189823020496359,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "anthropic/claude-5-fable-20260609",
@@ -22828,7 +22828,7 @@
           "standard"
         ],
         "change": 0.009395495268412544,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "meta/muse-spark-1.3-contributor-20260902",
@@ -22846,7 +22846,7 @@
           "standard"
         ],
         "change": 0.007845976320983175,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "mistralai/codestral-embed-2505",
@@ -22864,7 +22864,7 @@
           "standard"
         ],
         "change": 0.0025917694322931486,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "stepfun/step-3.7-flash-20260528",
@@ -22882,7 +22882,7 @@
           "standard"
         ],
         "change": -0.004010147814800479,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "thedrummer/skyfall-36b-v2",
@@ -22900,7 +22900,7 @@
           "standard"
         ],
         "change": -0.004411220556225203,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/text-embedding-ada-002",
@@ -22918,7 +22918,7 @@
           "standard"
         ],
         "change": -0.0054914898911978755,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "black-forest-labs/flux.2-flex",
@@ -22936,7 +22936,7 @@
           "standard"
         ],
         "change": -0.013155373985176995,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "xiaomi/mimo-v2.6-flash-20260921",
@@ -22954,7 +22954,7 @@
           "standard"
         ],
         "change": -0.01535075265618501,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "recraft/recraft-v4.1-vector-20260514",
@@ -22972,7 +22972,7 @@
           "standard"
         ],
         "change": -0.017981566918434614,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "mistralai/mistral-small-24b-instruct-2501",
@@ -22990,7 +22990,7 @@
           "standard"
         ],
         "change": -0.018139833495804458,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "anthropic/claude-4.6-sonnet-20260217",
@@ -23009,7 +23009,7 @@
           "standard"
         ],
         "change": -0.018731685688694037,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "deepseek/deepseek-v3.2-20251201",
@@ -23027,7 +23027,7 @@
           "standard"
         ],
         "change": -0.019936656858521726,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-2.5-flash-lite",
@@ -23045,7 +23045,7 @@
           "standard"
         ],
         "change": -0.02038198063502073,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "elevenlabs/eleven-flash-v2-20260930",
@@ -23063,7 +23063,7 @@
           "standard"
         ],
         "change": -0.021079618287993162,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "anthropic/claude-4.5-haiku-20251001",
@@ -23081,7 +23081,7 @@
           "standard"
         ],
         "change": -0.022089714659655996,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3-vl-8b-instruct",
@@ -23099,7 +23099,7 @@
           "standard"
         ],
         "change": -0.023428004086407748,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "nvidia/nemotron-3.5-super-vl-20261015",
@@ -23118,7 +23118,7 @@
           "standard"
         ],
         "change": -0.0285836516635091,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "undi95/remm-slerp-l2-13b",
@@ -23136,7 +23136,7 @@
           "standard"
         ],
         "change": -0.030239490432600144,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "thinkingmachines/inkling-2-mini-20261120",
@@ -23154,7 +23154,7 @@
           "standard"
         ],
         "change": -0.03167028980922426,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-4.1-nano-2025-04-14",
@@ -23172,7 +23172,7 @@
           "standard"
         ],
         "change": -0.03279707352773866,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-3.1-flash-lite-image-20260630",
@@ -23190,7 +23190,7 @@
           "standard"
         ],
         "change": -0.03316733233531104,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "sao10k/l3-lunaris-8b",
@@ -23208,7 +23208,7 @@
           "standard"
         ],
         "change": -0.03417519301258845,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "nvidia/nemotron-3.5-rerank-8b-20261021",
@@ -23226,7 +23226,7 @@
           "free"
         ],
         "change": -0.03507782449778792,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "mistralai/voxtral-mini-transcribe-3-0-20261020",
@@ -23244,7 +23244,7 @@
           "standard"
         ],
         "change": -0.03663840017085273,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-4o-2024-11-20",
@@ -23262,7 +23262,7 @@
           "standard"
         ],
         "change": -0.03697860021136891,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemma-4-26b-a4b-it-20260403",
@@ -23281,7 +23281,7 @@
           "standard"
         ],
         "change": -0.03901567223896406,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-4o-mini-transcribe",
@@ -23299,7 +23299,7 @@
           "standard"
         ],
         "change": -0.03977188615433486,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "baidu/ernie-5.5-flash-preview-20261110",
@@ -23318,7 +23318,7 @@
           "standard"
         ],
         "change": -0.040438105436217196,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "deepseek/deepseek-chat-v3.1",
@@ -23336,7 +23336,7 @@
           "standard"
         ],
         "change": -0.04050114259216244,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-image-2.6-flare-20261104",
@@ -23354,7 +23354,7 @@
           "standard"
         ],
         "change": -0.04094281240401668,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemma-3-12b-it",
@@ -23372,7 +23372,7 @@
           "standard"
         ],
         "change": -0.041390900276271854,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "rekaai/reka-edge-2603",
@@ -23390,7 +23390,7 @@
           "standard"
         ],
         "change": -0.04186370262122269,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-6-luna-20260922",
@@ -23409,7 +23409,7 @@
           "standard"
         ],
         "change": -0.04268127219964549,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "mistralai/mistral-small-3.2-24b-instruct-2506",
@@ -23427,7 +23427,7 @@
           "standard"
         ],
         "change": -0.043748148296264215,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "mistralai/mistral-nemo",
@@ -23445,7 +23445,7 @@
           "standard"
         ],
         "change": -0.04654278420819648,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "morph/morph-v3-fast",
@@ -23463,7 +23463,7 @@
           "standard"
         ],
         "change": -0.04657720101836327,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "elevenlabs/eleven-v3-conversational-20260930",
@@ -23481,7 +23481,7 @@
           "standard"
         ],
         "change": -0.04710708690687979,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "aion-labs/aion-3.0-mini-20260707",
@@ -23499,7 +23499,7 @@
           "standard"
         ],
         "change": -0.04749945757043122,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemma-3-27b-it",
@@ -23517,7 +23517,7 @@
           "standard"
         ],
         "change": -0.04824034230395927,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3-embedding-8b",
@@ -23535,7 +23535,7 @@
           "standard"
         ],
         "change": -0.05050915378422169,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "meta/muse-image-1.0-eval-20260824",
@@ -23553,7 +23553,7 @@
           "standard"
         ],
         "change": -0.05076068127844982,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-4o-2024-08-06",
@@ -23571,7 +23571,7 @@
           "standard"
         ],
         "change": -0.053248389689312274,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3-32b-04-28",
@@ -23589,7 +23589,7 @@
           "standard"
         ],
         "change": -0.05450443959205021,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "deepseek/deepseek-v4-flash-20260731",
@@ -23608,7 +23608,7 @@
           "standard"
         ],
         "change": -0.054983921187182434,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "perplexity/pplx-embed-v2-context-0.6b-20261120",
@@ -23626,7 +23626,7 @@
           "standard"
         ],
         "change": -0.057988477087606585,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "mistralai/voxtral-small-24b-2507",
@@ -23644,7 +23644,7 @@
           "standard"
         ],
         "change": -0.058134192280522974,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "elevenlabs/eleven-turbo-v2.5-20260930",
@@ -23662,7 +23662,7 @@
           "standard"
         ],
         "change": -0.05915873177233348,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/lyria-3-clip-preview-20260330",
@@ -23680,7 +23680,7 @@
           "standard"
         ],
         "change": -0.05964207406642804,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "meta-llama/llama-guard-4-12b",
@@ -23698,7 +23698,7 @@
           "standard"
         ],
         "change": -0.060248334069152774,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "voyageai/voyage-4-lite-20260727",
@@ -23716,7 +23716,7 @@
           "standard"
         ],
         "change": -0.06222761167607343,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "jaredpalmer/kev-4b-20260924",
@@ -23734,7 +23734,7 @@
           "standard"
         ],
         "change": -0.06243242192660508,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "perplexity/sonar-deep-research",
@@ -23752,7 +23752,7 @@
           "standard"
         ],
         "change": -0.06411848649571139,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "black-forest-labs/flux-3-image-20261001",
@@ -23770,7 +23770,7 @@
           "standard"
         ],
         "change": -0.0646834704796503,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "perplexity/sonar",
@@ -23788,7 +23788,7 @@
           "standard"
         ],
         "change": -0.0655748106445814,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-2.5-flash-image",
@@ -23806,7 +23806,7 @@
           "standard"
         ],
         "change": -0.06839042642508925,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "deepseek/deepseek-v4-flash-20260423",
@@ -23824,7 +23824,7 @@
           "standard"
         ],
         "change": -0.06855944266052628,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "upstage/solar-pro-4-contributor-20261125",
@@ -23842,7 +23842,7 @@
           "standard"
         ],
         "change": -0.0748639773135489,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3-30b-a3b-instruct-2507",
@@ -23860,7 +23860,7 @@
           "standard"
         ],
         "change": -0.07568535088275027,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "z-ai/glm-5.3-prime-20260921",
@@ -23878,7 +23878,7 @@
           "standard"
         ],
         "change": -0.07732256986517724,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "meta-llama/llama-4-maverick-17b-128e-instruct",
@@ -23896,7 +23896,7 @@
           "standard"
         ],
         "change": -0.07815348422213816,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "voyageai/rerank-3-20260930",
@@ -23914,7 +23914,7 @@
           "standard"
         ],
         "change": -0.08176938282716925,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "voyageai/rerank-2.5-lite-20260727",
@@ -23932,7 +23932,7 @@
           "standard"
         ],
         "change": -0.08257764254254844,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-embedding-001",
@@ -23950,7 +23950,7 @@
           "standard"
         ],
         "change": -0.08294088879983894,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "perplexity/sonar-pro",
@@ -23968,7 +23968,7 @@
           "standard"
         ],
         "change": -0.08403174620916894,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "anthropic/claude-4.8-opus-20260528",
@@ -23986,7 +23986,7 @@
           "standard"
         ],
         "change": -0.08621408897182126,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "meta-llama/llama-3.3-70b-instruct",
@@ -24004,7 +24004,7 @@
           "standard"
         ],
         "change": -0.09061024763454595,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-3.8-flash-lite-tts-20260922",
@@ -24022,7 +24022,7 @@
           "standard"
         ],
         "change": -0.09188754227180025,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "baseten/mammoth-1-20261021",
@@ -24040,7 +24040,7 @@
           "standard"
         ],
         "change": -0.0931317616238973,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "aion-labs/aion-2.0-20260223",
@@ -24058,7 +24058,7 @@
           "standard"
         ],
         "change": -0.09593872301202652,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "upstage/solar-pro4-20260810",
@@ -24076,7 +24076,7 @@
           "standard"
         ],
         "change": -0.0960046232006436,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "deepseek/deepseek-v3.2-exp",
@@ -24094,7 +24094,7 @@
           "standard"
         ],
         "change": -0.09640854726213628,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3.8-flash-20260826",
@@ -24112,7 +24112,7 @@
           "standard"
         ],
         "change": -0.09686224577093393,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "z-ai/glm-5v-turbo-20260401",
@@ -24130,7 +24130,7 @@
           "standard"
         ],
         "change": -0.09917372418052106,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "z-ai/glm-4.5-air",
@@ -24148,7 +24148,7 @@
           "standard"
         ],
         "change": -0.10108743058345251,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-4-argon-20261013",
@@ -24167,7 +24167,7 @@
           "standard"
         ],
         "change": -0.10121229843284234,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3-coder-next-2025-02-03",
@@ -24185,7 +24185,7 @@
           "standard"
         ],
         "change": -0.10194079489730774,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "krea/krea-2-large-20260720",
@@ -24203,7 +24203,7 @@
           "standard"
         ],
         "change": -0.10200636551362921,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "bytedance-seed/seedream-4.5-20251203",
@@ -24221,7 +24221,7 @@
           "standard"
         ],
         "change": -0.10236833709790008,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5-2025-08-07",
@@ -24239,7 +24239,7 @@
           "standard"
         ],
         "change": -0.10268296022395279,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3-235b-a22b-07-25",
@@ -24257,7 +24257,7 @@
           "standard"
         ],
         "change": -0.1047402755812973,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "recraft/recraft-v4.1-flash-20260923",
@@ -24275,7 +24275,7 @@
           "standard"
         ],
         "change": -0.11209105985671264,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "fish-audio/s2.1-pro-20260729",
@@ -24293,7 +24293,7 @@
           "standard"
         ],
         "change": -0.11357667047962394,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "minimax/minimax-m3-20260531",
@@ -24311,7 +24311,7 @@
           "standard"
         ],
         "change": -0.11357830687187252,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-4o-mini",
@@ -24329,7 +24329,7 @@
           "standard"
         ],
         "change": -0.11408063934567421,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-4.1-2025-04-14",
@@ -24347,7 +24347,7 @@
           "standard"
         ],
         "change": -0.11459326906860444,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "hexgrad/kokoro-82m",
@@ -24365,7 +24365,7 @@
           "standard"
         ],
         "change": -0.11636662339518648,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "x-ai/grok-4.20-20260309",
@@ -24383,7 +24383,7 @@
           "standard"
         ],
         "change": -0.11788079941553208,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/lyria-3-pro-preview-20260330",
@@ -24401,7 +24401,7 @@
           "standard"
         ],
         "change": -0.1194678906323236,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "perplexity/sonar-reasoning-pro",
@@ -24419,7 +24419,7 @@
           "standard"
         ],
         "change": -0.12026817640621945,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "recraft/recraft-v4.1-pro-20260514",
@@ -24437,7 +24437,7 @@
           "standard"
         ],
         "change": -0.12139032713985315,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "tencent/hy-mt2-1.8b-20260521",
@@ -24455,7 +24455,7 @@
           "standard"
         ],
         "change": -0.12246346526846744,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "mistralai/ministral-14b-2512",
@@ -24473,7 +24473,7 @@
           "standard"
         ],
         "change": -0.12302589416526336,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5.2-20251211",
@@ -24491,7 +24491,7 @@
           "standard"
         ],
         "change": -0.13390555655858194,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "aion-labs/aion-3.0-20260707",
@@ -24509,7 +24509,7 @@
           "standard"
         ],
         "change": -0.1355655298425817,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-audio-mini",
@@ -24527,7 +24527,7 @@
           "standard"
         ],
         "change": -0.1370825875632657,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-embedding-2-preview",
@@ -24545,7 +24545,7 @@
           "standard"
         ],
         "change": -0.1375561398415614,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "z-ai/glm-4.7-flash-20260119",
@@ -24563,7 +24563,7 @@
           "standard"
         ],
         "change": -0.1376340628392427,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3.5-plus-20260216",
@@ -24581,7 +24581,7 @@
           "standard"
         ],
         "change": -0.1397070547628426,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "mancer/weaver",
@@ -24599,7 +24599,7 @@
           "standard"
         ],
         "change": -0.1409264341617729,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "z-ai/glm-5.3-flashx-20260918",
@@ -24617,7 +24617,7 @@
           "standard"
         ],
         "change": -0.14229335283328695,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5.2-pro-20251211",
@@ -24635,7 +24635,7 @@
           "standard"
         ],
         "change": -0.1425192501818447,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen-image-3-20260805",
@@ -24653,7 +24653,7 @@
           "standard"
         ],
         "change": -0.1430549583371915,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "anthracite-org/magnum-v4-72b",
@@ -24671,7 +24671,7 @@
           "standard"
         ],
         "change": -0.14315294567402956,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "microsoft/mai-image-2.6-flash-20260904",
@@ -24689,7 +24689,7 @@
           "standard"
         ],
         "change": -0.14357394753945926,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "thedrummer/cydonia-24b-v4.1",
@@ -24707,7 +24707,7 @@
           "standard"
         ],
         "change": -0.14402008487182416,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "nvidia/nemotron-3-super-120b-a12b-20230311",
@@ -24725,7 +24725,7 @@
           "standard"
         ],
         "change": -0.15137937006022098,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3-coder-flash",
@@ -24743,7 +24743,7 @@
           "standard"
         ],
         "change": -0.154278855477601,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5.6-terra-20260709",
@@ -24762,7 +24762,7 @@
           "standard"
         ],
         "change": -0.15795035830540124,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3.7-max-20260520",
@@ -24780,7 +24780,7 @@
           "standard"
         ],
         "change": -0.15950359685562704,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "mistralai/mistral-saba-2502",
@@ -24798,7 +24798,7 @@
           "standard"
         ],
         "change": -0.16090431415832224,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-3.1-flash-image-preview-20260226",
@@ -24816,7 +24816,7 @@
           "standard"
         ],
         "change": -0.16316581849807257,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "bytedance-seed/seedream-5-0-pro-20260812",
@@ -24834,7 +24834,7 @@
           "standard"
         ],
         "change": -0.1657785664132363,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-oss-20b",
@@ -24853,7 +24853,7 @@
           "standard"
         ],
         "change": -0.18078293013988087,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "mistralai/devstral-2512",
@@ -24871,7 +24871,7 @@
           "standard"
         ],
         "change": -0.1831764343709532,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5.6-sol-pro-20260709",
@@ -24889,7 +24889,7 @@
           "standard"
         ],
         "change": -0.1901579737619162,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5.1-20251113",
@@ -24907,7 +24907,7 @@
           "standard"
         ],
         "change": -0.19218456183467134,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "meta/muse-spark-1.2-20260805",
@@ -24925,7 +24925,7 @@
           "standard"
         ],
         "change": -0.1956579712497914,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "intfloat/multilingual-e5-large-20251117",
@@ -24943,7 +24943,7 @@
           "standard"
         ],
         "change": -0.197941697520907,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3.8-max-prime-20260923",
@@ -24961,7 +24961,7 @@
           "standard"
         ],
         "change": -0.19901057430518604,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-6.1-sol-pro-20260929",
@@ -24979,7 +24979,7 @@
           "standard"
         ],
         "change": -0.20136915674537706,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "fish-audio/s1-20260729",
@@ -24997,7 +24997,7 @@
           "standard"
         ],
         "change": -0.2047779292462273,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "amazon/nova-pro-v1",
@@ -25015,7 +25015,7 @@
           "standard"
         ],
         "change": -0.21216264265830104,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-6-astra-pro-20260903",
@@ -25033,7 +25033,7 @@
           "standard"
         ],
         "change": -0.2146818345000931,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "z-ai/glm-5.1-20260406",
@@ -25051,7 +25051,7 @@
           "standard"
         ],
         "change": -0.21503643962078173,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "moonshotai/kimi-k2.7-code-20260612",
@@ -25069,7 +25069,7 @@
           "standard"
         ],
         "change": -0.21700887062025734,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "prism-ml/ternary-bonsai-2-9b-20261015",
@@ -25087,7 +25087,7 @@
           "standard"
         ],
         "change": -0.21737513579474307,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3.5-35b-a3b-20260224",
@@ -25105,7 +25105,7 @@
           "standard"
         ],
         "change": -0.21808816797323938,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "mistralai/voxtral-mini-tts-2603",
@@ -25123,7 +25123,7 @@
           "standard"
         ],
         "change": -0.21871707536458873,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "sentence-transformers/multi-qa-mpnet-base-dot-v1-20251117",
@@ -25141,7 +25141,7 @@
           "standard"
         ],
         "change": -0.21898664085961428,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "recraft/recraft-v4-pro-20260413",
@@ -25159,7 +25159,7 @@
           "standard"
         ],
         "change": -0.22027493214487376,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3.8-27b-20260814",
@@ -25178,7 +25178,7 @@
           "standard"
         ],
         "change": -0.22157437185245885,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "deepgram/aura-2-20260716",
@@ -25196,7 +25196,7 @@
           "standard"
         ],
         "change": -0.22202327358052987,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "amazon/nova-micro-v1",
@@ -25214,7 +25214,7 @@
           "standard"
         ],
         "change": -0.22235413608080729,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "z-ai/glm-5-turbo-20260315",
@@ -25232,7 +25232,7 @@
           "standard"
         ],
         "change": -0.22675907211299237,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "deepseek/deepseek-v4-pro-20260423",
@@ -25250,7 +25250,7 @@
           "standard"
         ],
         "change": -0.23077634400261038,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "krea/krea-2-medium-20260720",
@@ -25268,7 +25268,7 @@
           "standard"
         ],
         "change": -0.23434992474471775,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "reflection/beam-1.0-501b-a23b-20261016",
@@ -25286,7 +25286,7 @@
           "standard"
         ],
         "change": -0.2392469551928161,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "sakana/namazu-20260811",
@@ -25304,7 +25304,7 @@
           "standard"
         ],
         "change": -0.24303722977240602,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "typesafe/jev-1.13-20260917",
@@ -25322,7 +25322,7 @@
           "standard"
         ],
         "change": -0.24429425956758224,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "perplexity/pplx-embed-v2-context-9b-20261120",
@@ -25340,7 +25340,7 @@
           "standard"
         ],
         "change": -0.2461666814713375,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "sentence-transformers/paraphrase-minilm-l6-v2-20251117",
@@ -25358,7 +25358,7 @@
           "standard"
         ],
         "change": -0.24911540053188247,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-audio",
@@ -25376,7 +25376,7 @@
           "standard"
         ],
         "change": -0.25335832719434015,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "minimax/minimax-m2.7-20260318",
@@ -25394,7 +25394,7 @@
           "standard"
         ],
         "change": -0.25367216173808754,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "mistralai/pixtral-large-2502",
@@ -25412,7 +25412,7 @@
           "standard"
         ],
         "change": -0.26509928808806066,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "deepseek/deepseek-v4-flash-vision-exp-20260821",
@@ -25430,7 +25430,7 @@
           "standard"
         ],
         "change": -0.2674500095232291,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "cohere/embed-5-pro-20261029",
@@ -25448,7 +25448,7 @@
           "standard"
         ],
         "change": -0.2684726117353572,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3-30b-a3b-04-28",
@@ -25466,7 +25466,7 @@
           "standard"
         ],
         "change": -0.27110352285858114,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemma-3-4b-it",
@@ -25484,7 +25484,7 @@
           "standard"
         ],
         "change": -0.2754992226668232,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "black-forest-labs/flux.2-max",
@@ -25502,7 +25502,7 @@
           "standard"
         ],
         "change": -0.27766677176830984,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "meta-llama/llama-3.1-70b-instruct",
@@ -25520,7 +25520,7 @@
           "standard"
         ],
         "change": -0.28079596920434674,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "nace-ai/drex-max-finance-20261110",
@@ -25538,7 +25538,7 @@
           "standard"
         ],
         "change": -0.28128840093436214,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "elorian/glimpse-20261016",
@@ -25556,7 +25556,7 @@
           "standard"
         ],
         "change": -0.2813316518174418,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5-image",
@@ -25574,7 +25574,7 @@
           "standard"
         ],
         "change": -0.28970620658720553,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "perplexity/sonar-pro-search",
@@ -25592,7 +25592,7 @@
           "standard"
         ],
         "change": -0.29130317605194916,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "minimax/speech-2.8-hd-20260716",
@@ -25610,7 +25610,7 @@
           "standard"
         ],
         "change": -0.29313653581440213,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "scaledown/summarize-20260928",
@@ -25628,7 +25628,7 @@
           "standard"
         ],
         "change": -0.29360906184704616,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "z-ai/glm-5.3-flashx-legal-20261102",
@@ -25646,7 +25646,7 @@
           "standard"
         ],
         "change": -0.296862803899353,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5.2-codex-20260114",
@@ -25664,7 +25664,7 @@
           "standard"
         ],
         "change": -0.3007031075955927,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "bytedance-seed/seed-audio-1-0-20260630",
@@ -25682,7 +25682,7 @@
           "standard"
         ],
         "change": -0.3013531448490215,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "upstage/solar-decide-20260928",
@@ -25700,7 +25700,7 @@
           "standard"
         ],
         "change": -0.3040606464748706,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "cloudflare/clef",
@@ -25718,7 +25718,7 @@
           "standard"
         ],
         "change": -0.30581754223942326,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "perceptron/perceptron-mk1-20260512",
@@ -25736,7 +25736,7 @@
           "standard"
         ],
         "change": -0.306767678782854,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen4-max-20261115",
@@ -25754,7 +25754,7 @@
           "standard"
         ],
         "change": -0.30844913103160165,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen-image-2.1-pro-20261016",
@@ -25772,7 +25772,7 @@
           "standard"
         ],
         "change": -0.31173050937351515,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "recraft/recraft-v4-styles-20260826",
@@ -25790,7 +25790,7 @@
           "standard"
         ],
         "change": -0.312687270217421,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5-pro-2025-10-06",
@@ -25808,7 +25808,7 @@
           "standard"
         ],
         "change": -0.3226275822947303,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "amazon/nova-lite-v1",
@@ -25826,7 +25826,7 @@
           "standard"
         ],
         "change": -0.33162888329779333,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "minimax/minimax-h3-image-20261110",
@@ -25844,7 +25844,7 @@
           "standard"
         ],
         "change": -0.3318976838948894,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen-image-2.1-turbo-20261016",
@@ -25862,7 +25862,7 @@
           "standard"
         ],
         "change": -0.3417561119245854,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-3.1-pro-preview-customtools-20260219",
@@ -25880,7 +25880,7 @@
           "standard"
         ],
         "change": -0.34310368410492653,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3-embedding-4b",
@@ -25898,7 +25898,7 @@
           "standard"
         ],
         "change": -0.3477713538027621,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "tencent/hy3-20260706",
@@ -25916,7 +25916,7 @@
           "standard"
         ],
         "change": -0.3641293121854759,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "meta/muse-glimmer-30b-20260810",
@@ -25934,7 +25934,7 @@
           "standard"
         ],
         "change": -0.378093375720457,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "liquid/d1.2-ultra-20261116",
@@ -25952,7 +25952,7 @@
           "standard"
         ],
         "change": -0.3893139071085125,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "xiaomi/mimo-v2.6-pro-ultraspeed-20260921",
@@ -25970,7 +25970,7 @@
           "standard"
         ],
         "change": -0.3965104648743502,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-6-astra-20260903",
@@ -25989,7 +25989,7 @@
           "standard"
         ],
         "change": -0.3972564159206655,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "sesame/csm-1b",
@@ -26007,7 +26007,7 @@
           "standard"
         ],
         "change": -0.40038213203320594,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "liquid/lfm-2.5-24b-a2b-20261012",
@@ -26025,7 +26025,7 @@
           "standard"
         ],
         "change": -0.40263780436356716,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "assemblyai/assemblyai-tts-1-20261028",
@@ -26043,7 +26043,7 @@
           "standard"
         ],
         "change": -0.4063740689831538,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "bytedance/ui-tars-1.5-7b",
@@ -26061,7 +26061,7 @@
           "standard"
         ],
         "change": -0.4064360720247614,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "z-ai/glm-4.5v",
@@ -26079,7 +26079,7 @@
           "standard"
         ],
         "change": -0.4073370777512907,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "cohere/command-r-plus-08-2024",
@@ -26097,7 +26097,7 @@
           "standard"
         ],
         "change": -0.4249897129228263,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-nano-banana-2.1-20261006",
@@ -26115,7 +26115,7 @@
           "standard"
         ],
         "change": -0.428935119916071,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "minimax/minimax-m2.5-20260211",
@@ -26133,7 +26133,7 @@
           "standard"
         ],
         "change": -0.4543678683780092,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "amazon/nova-2-lite-v1",
@@ -26151,7 +26151,7 @@
           "standard"
         ],
         "change": -0.4553695436169284,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3.6-35b-a3b-20260415",
@@ -26169,7 +26169,7 @@
           "standard"
         ],
         "change": -0.4554755735332332,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "recraft/recraft-v4.1-20260514",
@@ -26187,7 +26187,7 @@
           "standard"
         ],
         "change": -0.45584675818929715,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "z-ai/glm-4.6-20251208",
@@ -26205,7 +26205,7 @@
           "standard"
         ],
         "change": -0.4580245711105487,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5.4-nano-20260317",
@@ -26223,7 +26223,7 @@
           "standard"
         ],
         "change": -0.46427574302634755,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "canopylabs/orpheus-3b-0.1-ft",
@@ -26241,7 +26241,7 @@
           "standard"
         ],
         "change": -0.47205661202418914,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "thenlper/gte-large-20251117",
@@ -26259,7 +26259,7 @@
           "standard"
         ],
         "change": -0.4766033108664096,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "mistralai/mistral-small-3.1-24b-instruct-2503",
@@ -26277,7 +26277,7 @@
           "standard"
         ],
         "change": -0.4773975704647285,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "sourceful/riverflow-v2.5-pro-20260605",
@@ -26295,7 +26295,7 @@
           "standard"
         ],
         "change": -0.4792445877660195,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "inference-net/schematron-v2-small-20260902",
@@ -26313,7 +26313,7 @@
           "standard"
         ],
         "change": -0.48412743119567686,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "relace/relace-apply-3",
@@ -26331,7 +26331,7 @@
           "standard"
         ],
         "change": -0.49816910032109013,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-4-carbon-20261110",
@@ -26350,7 +26350,7 @@
           "standard"
         ],
         "change": -0.5078523555135783,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "tencent/hy4-20261104",
@@ -26368,7 +26368,7 @@
           "standard"
         ],
         "change": -0.5140327353541922,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3-tts-1.7b",
@@ -26386,7 +26386,7 @@
           "standard"
         ],
         "change": -0.5144677478430983,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "thedrummer/unslopnemo-12b",
@@ -26404,7 +26404,7 @@
           "standard"
         ],
         "change": -0.5229523984317018,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "voyageai/voyage-4-20260727",
@@ -26422,7 +26422,7 @@
           "standard"
         ],
         "change": -0.5234683191254464,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "perplexity/pplx-embed-v1-0.6B",
@@ -26440,7 +26440,7 @@
           "standard"
         ],
         "change": -0.5366873670308073,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5.1-codex-max-20251204",
@@ -26458,7 +26458,7 @@
           "standard"
         ],
         "change": -0.5373290745691384,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "rekaai/reka-flash-3",
@@ -26476,7 +26476,7 @@
           "standard"
         ],
         "change": -0.5404519771478273,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "perplexity/pplx-embed-v1-4B",
@@ -26494,7 +26494,7 @@
           "standard"
         ],
         "change": -0.5406605612487199,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "tencent/hy4-flash-20261116",
@@ -26512,7 +26512,7 @@
           "standard"
         ],
         "change": -0.5485512122419585,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-3-pro-image-20260528",
@@ -26530,7 +26530,7 @@
           "standard"
         ],
         "change": -0.5593604060637162,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen-image-3-pro-20260805",
@@ -26548,7 +26548,7 @@
           "standard"
         ],
         "change": -0.5698650447568793,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "ricursiveai/ripple-65b-preview-20261104",
@@ -26566,7 +26566,7 @@
           "standard"
         ],
         "change": -0.572507033430482,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "voyageai/voyage-multimodal-3.5-20260727",
@@ -26584,7 +26584,7 @@
           "standard"
         ],
         "change": -0.57253980111001,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-5.6-terra-pro-20260709",
@@ -26602,7 +26602,7 @@
           "standard"
         ],
         "change": -0.5781745774231619,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "sentence-transformers/all-minilm-l12-v2-20251117",
@@ -26620,7 +26620,7 @@
           "standard"
         ],
         "change": -0.5824408410215501,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-omni-1.2-flash-20261105",
@@ -26638,7 +26638,7 @@
           "standard"
         ],
         "change": -0.5875553857599648,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "respan/span-01-20260925",
@@ -26656,7 +26656,7 @@
           "standard"
         ],
         "change": -0.5919867868314621,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "respan/span-01-lite-20260925",
@@ -26675,7 +26675,7 @@
           "standard"
         ],
         "change": -0.597578460612673,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "nace-ai/drex-max-20261016",
@@ -26693,7 +26693,7 @@
           "standard"
         ],
         "change": -0.6034864534060108,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/gemini-omni-1.1-flash-20260911",
@@ -26711,7 +26711,7 @@
           "standard"
         ],
         "change": -0.6057412551131418,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "sakana/fugu-max-20260911",
@@ -26729,7 +26729,7 @@
           "standard"
         ],
         "change": -0.609164829183445,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "sakana/fugu-ultra-20260615",
@@ -26747,7 +26747,7 @@
           "standard"
         ],
         "change": -0.6276916321550099,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "bytedance-seed/seed-2.0-lite-20260309",
@@ -26765,7 +26765,7 @@
           "standard"
         ],
         "change": -0.6413777770575708,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "mistralai/mixtral-8x22b-instruct",
@@ -26783,7 +26783,7 @@
           "standard"
         ],
         "change": -0.6428400259215987,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "minimax/minimax-h3-image-highspeed-20261110",
@@ -26801,7 +26801,7 @@
           "standard"
         ],
         "change": -0.6533369941410119,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "elevenlabs/eleven-turbo-v2-20260930",
@@ -26819,7 +26819,7 @@
           "standard"
         ],
         "change": -0.6706276480441423,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "amazon/titan-embed-image-v1-20261026",
@@ -26837,7 +26837,7 @@
           "standard"
         ],
         "change": -0.6767154961488439,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "thinkingmachines/inkling-small-20260730",
@@ -26856,7 +26856,7 @@
           "standard"
         ],
         "change": -0.683476258906296,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "anthropic/claude-4.5-opus-20251124",
@@ -26874,7 +26874,7 @@
           "standard"
         ],
         "change": -0.68791299290833,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "krea/k3-edit-20260914",
@@ -26892,7 +26892,7 @@
           "standard"
         ],
         "change": -0.7037513223671793,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3-reranker-0.6b",
@@ -26910,7 +26910,7 @@
           "standard"
         ],
         "change": -0.7056444095347442,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "radixark/daisyrose-27b-20261120",
@@ -26928,7 +26928,7 @@
           "standard"
         ],
         "change": -0.7064199245708814,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "bytedance-seed/seed-2-1-turbo-20260810",
@@ -26946,7 +26946,7 @@
           "standard"
         ],
         "change": -0.7152250147983422,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "mistralai/mistral-large-2407",
@@ -26964,7 +26964,7 @@
           "standard"
         ],
         "change": -0.7165954165395885,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "nace-ai/drex-v2.0-20261009",
@@ -26982,7 +26982,7 @@
           "standard"
         ],
         "change": -0.7190945650942515,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "tencent/hy-mt2-30b-a3b-20260521",
@@ -27000,7 +27000,7 @@
           "standard"
         ],
         "change": -0.7525188932625653,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "baai/bge-large-en-v1.5-20251117",
@@ -27018,7 +27018,7 @@
           "standard"
         ],
         "change": -0.7608938151669747,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "perceptron/perceptron-mk1.5-20260925",
@@ -27036,7 +27036,7 @@
           "standard"
         ],
         "change": -0.7872176871542326,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "perplexity/pplx-decider-flash-v1.3-20261112",
@@ -27054,7 +27054,7 @@
           "free"
         ],
         "change": -0.7990336003874543,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "baseten/joey-1-20261029",
@@ -27072,7 +27072,7 @@
           "standard"
         ],
         "change": -0.8202223300661943,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "mistralai/voxtral-small-transcribe-3-0-20261020",
@@ -27090,7 +27090,7 @@
           "standard"
         ],
         "change": -0.8296138034183822,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "scaledown/classify-1-20260928",
@@ -27108,7 +27108,7 @@
           "standard"
         ],
         "change": -0.8869255610357384,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "scaledown/extract-20260928",
@@ -27126,7 +27126,7 @@
           "standard"
         ],
         "change": -0.8927408710696029,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "minimax/speech-2.8-turbo-20260716",
@@ -27144,7 +27144,7 @@
           "standard"
         ],
         "change": -0.9231825552910327,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "stepfun/step-5-preview-20261008",
@@ -27162,7 +27162,7 @@
           "standard"
         ],
         "change": -0.946031140769866,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "nace-ai/drex-v1.5-20261009",
@@ -27180,7 +27180,7 @@
           "standard"
         ],
         "change": -0.9567160065700522,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "intfloat/e5-large-v2-20251117",
@@ -27198,7 +27198,7 @@
           "standard"
         ],
         "change": -0.9899121872434383,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/whisper-1",
@@ -27216,7 +27216,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "bytedance/seedance-2.5-20260807",
@@ -27234,7 +27234,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "microsoft/azure-llm-speech-20261202",
@@ -27252,7 +27252,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "fish-audio/transcribe-2-pro-20261202",
@@ -27270,7 +27270,7 @@
           "free"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/chirp-3",
@@ -27288,7 +27288,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "microsoft/mai-transcribe-1.5",
@@ -27306,7 +27306,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "alibaba/wan-3.0-20260824",
@@ -27324,7 +27324,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/whisper-large-v3-turbo",
@@ -27342,7 +27342,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/whisper-large-v3",
@@ -27360,7 +27360,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/veo-3.1-lite-20260331",
@@ -27378,7 +27378,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "minimax/hailuo-03-20260730",
@@ -27396,7 +27396,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "openai/gpt-transcribe-20260805",
@@ -27414,7 +27414,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "meta/muse-voice-transcribe-1.0-20260903",
@@ -27432,7 +27432,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "bytedance/seedance-2.5-flash-20261115",
@@ -27450,7 +27450,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b-20260813",
@@ -27468,7 +27468,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "microsoft/mai-transcribe-2.5-20261203",
@@ -27486,7 +27486,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "microsoft/mai-transcribe-2-20260903",
@@ -27504,7 +27504,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "mistralai/voxtral-small-24b-2507-stt-20260813",
@@ -27522,7 +27522,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "minimax/hailuo-2.3-20260420",
@@ -27540,7 +27540,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "elevenlabs/scribe-v2-20260929",
@@ -27558,7 +27558,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "runway/gen-4.5-20260729",
@@ -27576,7 +27576,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "alibaba/happyhorse-1.1-20260624",
@@ -27594,7 +27594,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "alibaba/happyhorse-1.0-20260624",
@@ -27612,7 +27612,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "assemblyai/universal-3-6-pro-20261014",
@@ -27630,7 +27630,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "x-ai/grok-stt-2.0-20260918",
@@ -27648,7 +27648,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "mistralai/voxtral-mini-3b-2507-20260813",
@@ -27666,7 +27666,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "heygen/heygen-video-1-20260930",
@@ -27684,7 +27684,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "cohere/rerank-4-pro",
@@ -27702,7 +27702,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "bytedance/seedance-2.0-mini-20260811",
@@ -27720,7 +27720,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "tbc/mischief-1-20261023",
@@ -27738,7 +27738,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "assemblyai/universal-3-5-pro-20260914",
@@ -27756,7 +27756,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "black-forest-labs/flux-3-video-20260804",
@@ -27774,7 +27774,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "cohere/rerank-v3.5",
@@ -27792,7 +27792,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "minimax/hailuo-3-max-20260901",
@@ -27810,7 +27810,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "amazon/rerank-v1-20261203",
@@ -27828,7 +27828,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/veo-3.1-20260320",
@@ -27846,7 +27846,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "x-ai/grok-imagine-video-1.5-20260719",
@@ -27864,7 +27864,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "nvidia/nemotron-3.5-transcribe-20261028",
@@ -27882,7 +27882,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "google/veo-3.1-fast-20260320",
@@ -27900,7 +27900,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "alibaba/wan-3.0-prime-20260827",
@@ -27918,7 +27918,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "fish-audio/transcribe-1-pro-20260924",
@@ -27936,7 +27936,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "deepgram/nova-3-20260714",
@@ -27954,7 +27954,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "heygen/heygen-avatar-6-20261117",
@@ -27972,7 +27972,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "fish-audio/transcribe-1-20260729",
@@ -27990,7 +27990,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "elevenlabs/scribe-v2-medical-20260929",
@@ -28008,7 +28008,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "nvidia/parakeet-tdt-0.6b-v3",
@@ -28026,7 +28026,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "black-forest-labs/flux-video-upscale-20260819",
@@ -28044,7 +28044,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "runway/aleph-2-20260729",
@@ -28062,7 +28062,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "bytedance/seedance-2.0-20260414",
@@ -28080,7 +28080,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3-asr-0.6b-20260813",
@@ -28098,7 +28098,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "qwen/qwen3-asr-1.7b-20260813",
@@ -28116,7 +28116,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "bytedance/seedance-2.0-fast-20260414",
@@ -28134,7 +28134,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "moondream/parakeet-ultra-20261102",
@@ -28152,7 +28152,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "cohere/rerank-4-fast",
@@ -28170,7 +28170,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "x-ai/grok-imagine-video-1.5-lite-20261001",
@@ -28188,7 +28188,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "black-forest-labs/flux-video-edit-20260910",
@@ -28206,7 +28206,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "heygen/heygen-avatar-6-turbo-20261117",
@@ -28224,7 +28224,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "x-ai/grok-imagine-video-20260512",
@@ -28242,7 +28242,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       },
       {
         "model_permaslug": "heygen/avatar-iv-20260625",
@@ -28260,7 +28260,7 @@
           "standard"
         ],
         "change": null,
-        "scrape_time": "2026-12-04T01:39:21Z"
+        "scrape_time": "2026-12-04T01:47:14Z"
       }
     ]
   }
